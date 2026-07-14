@@ -1,0 +1,165 @@
+{
+  "responses": {
+    "symptom_inquiry": {
+      "templates": [
+        "Based on your description of {symptoms}, here are some insights. These symptoms can be associated with various conditions. It's important to monitor their duration and severity.",
+        "I understand you're experiencing {symptoms}. These symptoms are commonly associated with several conditions. Let me provide some general information to help you understand what you may be dealing with.",
+        "Thank you for describing your symptoms: {symptoms}. While I can provide general information, please remember that only a healthcare professional can provide a proper diagnosis.",
+        "The symptoms you've mentioned — {symptoms} — could have multiple causes ranging from mild to more serious conditions. Here's what you should know."
+      ],
+      "follow_up_questions": [
+        "How long have you been experiencing these symptoms?",
+        "Have the symptoms been getting worse, better, or staying the same?",
+        "Are you currently taking any medications?",
+        "Have you experienced these symptoms before?",
+        "Do you have any known allergies or pre-existing conditions?"
+      ],
+      "disclaimer": "This information is for educational purposes only and should not be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider regarding any symptoms you are experiencing."
+    },
+    "medication_info": {
+      "templates": [
+        "{medication} belongs to the {drug_class} class of medications. It is commonly used for {common_uses}. Common side effects may include {side_effects}.",
+        "Here's what you should know about {medication}: it's classified as a {drug_class} and is typically prescribed for {common_uses}. Be aware of potential side effects such as {side_effects}.",
+        "Regarding {medication} — this is a {drug_class} medication. It's primarily used to treat {common_uses}. Some patients may experience {side_effects}.",
+        "Let me share some information about {medication}. As a {drug_class}, it works by addressing {common_uses}. Like all medications, it may cause side effects including {side_effects}."
+      ],
+      "follow_up_questions": [
+        "Are you currently taking this medication or considering starting it?",
+        "Are you taking any other medications I should know about?",
+        "Do you have any known drug allergies?",
+        "Has your doctor prescribed a specific dosage?",
+        "Are you experiencing any side effects?"
+      ],
+      "disclaimer": "Medication information provided is for general reference only. Always follow your prescribing doctor's instructions and consult your pharmacist about drug interactions and side effects."
+    },
+    "appointment_booking": {
+      "templates": [
+        "I can help you with scheduling an appointment. To proceed, I would need some information about the type of specialist you need and your preferred time.",
+        "I'd be happy to assist with booking your appointment. Let me know what type of doctor you're looking to see and any time preferences you have.",
+        "Scheduling a medical appointment is an important step. Please let me know the type of appointment you need (primary care, specialist, follow-up) and your availability.",
+        "I can guide you through the appointment booking process. What type of medical professional would you like to see, and when would be most convenient for you?"
+      ],
+      "follow_up_questions": [
+        "What type of specialist do you need to see?",
+        "Do you have a preferred date and time?",
+        "Is this a new patient visit or a follow-up?",
+        "Do you have a referral from your primary care physician?",
+        "Would you prefer an in-person visit or a telehealth appointment?"
+      ],
+      "disclaimer": "Appointment availability is subject to provider schedules. Please contact your healthcare provider's office directly to confirm and finalize your appointment."
+    },
+    "diagnosis_query": {
+      "templates": [
+        "{diagnosis} is a medical condition characterized by {description}. It's often associated with symptoms such as {related_symptoms}.",
+        "Let me explain {diagnosis}: {description}. People with this condition commonly experience {related_symptoms}.",
+        "Here's an overview of {diagnosis}: {description}. Key symptoms to be aware of include {related_symptoms}.",
+        "{diagnosis} — {description}. This condition is typically recognized by symptoms including {related_symptoms}. Early detection and treatment are important."
+      ],
+      "follow_up_questions": [
+        "Were you recently diagnosed with this condition?",
+        "Would you like to know about treatment options?",
+        "Do you have a family history of this condition?",
+        "Are you currently experiencing any of the related symptoms?",
+        "Would you like information about lifestyle modifications that may help?"
+      ],
+      "disclaimer": "Disease and condition information is provided for educational purposes only. Diagnosis requires proper clinical evaluation by a licensed healthcare professional."
+    },
+    "treatment_options": {
+      "templates": [
+        "There are several treatment approaches for {diagnosis}. These may include medication, lifestyle changes, therapy, or in some cases, surgical intervention. Let me provide some general options.",
+        "Treatment for {diagnosis} typically involves a combination of approaches. Your healthcare provider will determine the best plan based on your specific situation.",
+        "When it comes to treating {diagnosis}, there are multiple options available. The best approach depends on the severity of your condition and your overall health.",
+        "Here are some common treatment approaches for {diagnosis}. Remember, your doctor will tailor the treatment plan to your individual needs."
+      ],
+      "follow_up_questions": [
+        "Have you discussed treatment options with your doctor?",
+        "Are you currently undergoing any treatment?",
+        "Do you have any preferences for treatment type (medication, therapy, surgery)?",
+        "Are there any treatments you've tried that didn't work?",
+        "Do you have any concerns about specific treatment side effects?"
+      ],
+      "disclaimer": "Treatment information is for general knowledge only. All treatment decisions should be made in consultation with your healthcare provider who understands your complete medical history."
+    },
+    "emergency_assessment": {
+      "templates": [
+        "⚠️ IMPORTANT: Based on what you've described, this situation may require immediate medical attention. Please call emergency services (911) or go to the nearest emergency room right away.",
+        "🚨 URGENT: The symptoms you've described could indicate a serious medical emergency. Please seek immediate medical attention by calling 911 or visiting the nearest emergency department.",
+        "⚠️ EMERGENCY WARNING: What you're describing sounds like it could be a medical emergency. Do NOT wait — call 911 or go to your nearest emergency room immediately.",
+        "🚨 This situation requires urgent medical attention. Please call emergency services right away at 911. If someone is with you, ask them to help while you wait for emergency responders."
+      ],
+      "emergency_warning": "⚠️ CRITICAL: If you or someone else is experiencing a life-threatening emergency, call 911 (or your local emergency number) IMMEDIATELY. Do not rely on this chat for emergency medical decisions. Every second counts in a medical emergency.",
+      "follow_up_questions": [
+        "Are you or the person in a safe location right now?",
+        "Have you already called 911 or emergency services?",
+        "Is the person conscious and breathing?",
+        "How long ago did the symptoms start?",
+        "Are there other people around who can help?"
+      ],
+      "disclaimer": "This AI assistant is NOT a substitute for emergency medical services. In any medical emergency, call 911 immediately. Do not delay seeking professional emergency care."
+    },
+    "lab_results": {
+      "templates": [
+        "Regarding your lab results — {lab_test} results can provide important insights about your health. Let me help you understand what the values typically indicate.",
+        "Lab values for {lab_test} are typically interpreted within reference ranges that vary by laboratory. Here's some general guidance on understanding your results.",
+        "Understanding lab results like {lab_test} can be complex. While I can provide general reference ranges and explanations, your doctor is best equipped to interpret your specific results.",
+        "Let me help you understand your {lab_test} results. Keep in mind that results should always be interpreted in the context of your overall health and medical history."
+      ],
+      "follow_up_questions": [
+        "Which specific lab values are you concerned about?",
+        "When was the test performed?",
+        "Has your doctor reviewed these results with you?",
+        "Have you had this test done before for comparison?",
+        "Are you experiencing any symptoms related to these results?"
+      ],
+      "disclaimer": "Lab result interpretations provided are for general educational purposes. Lab values must be interpreted by your healthcare provider in the context of your complete medical profile and history."
+    },
+    "insurance_billing": {
+      "templates": [
+        "I can provide some general guidance about health insurance and medical billing. For specific coverage details, you'll need to contact your insurance provider directly.",
+        "Health insurance and billing can be complex. Let me help clarify some general concepts. For specifics about your plan, please contact your insurance company.",
+        "Regarding your insurance and billing question — here's some general information that may help. Your insurance provider or the hospital billing department can assist with specifics.",
+        "I understand insurance and billing questions can be stressful. Let me provide some general guidance to help you navigate this process."
+      ],
+      "follow_up_questions": [
+        "Do you have your insurance plan details available?",
+        "Is this related to a specific procedure or service?",
+        "Have you received an Explanation of Benefits (EOB) from your insurer?",
+        "Would you like help understanding specific billing terms?",
+        "Have you contacted your insurance provider's customer service?"
+      ],
+      "disclaimer": "Insurance and billing information provided is for general guidance only. Coverage details, costs, and policies vary by plan and provider. Contact your insurance company for specific coverage information."
+    },
+    "mental_health": {
+      "templates": [
+        "Thank you for reaching out about your mental health. It takes courage to discuss these topics. {symptoms} are more common than you might think, and there are effective treatments available.",
+        "I appreciate you sharing what you're going through. Mental health is just as important as physical health. Let me provide some information about {symptoms} and available resources.",
+        "What you're describing regarding {symptoms} is something many people experience. There's no shame in seeking help, and many effective treatment options exist.",
+        "Your mental health matters. The experiences you're describing with {symptoms} are valid, and there are professionals who specialize in helping with exactly these issues."
+      ],
+      "follow_up_questions": [
+        "How long have you been experiencing these feelings?",
+        "Have you spoken to a mental health professional before?",
+        "Are these feelings affecting your daily activities or relationships?",
+        "Do you have a support system of friends or family?",
+        "Would you like information about mental health resources and helplines?"
+      ],
+      "disclaimer": "If you are experiencing a mental health crisis or having thoughts of self-harm, please contact the 988 Suicide & Crisis Lifeline by calling or texting 988, or reach out to a mental health professional immediately."
+    },
+    "general_health": {
+      "templates": [
+        "Great question about general health! Here's some evidence-based information to help you maintain a healthy lifestyle.",
+        "Staying informed about health and wellness is important. Let me share some guidance based on current health recommendations.",
+        "Here's what the latest health guidelines suggest regarding your question about general wellness and preventive care.",
+        "Taking a proactive approach to your health is wonderful. Here's some information that may help you on your wellness journey."
+      ],
+      "follow_up_questions": [
+        "Are there specific health goals you're working toward?",
+        "Do you have any existing health conditions I should consider?",
+        "Are you currently following any diet or exercise program?",
+        "Would you like personalized wellness recommendations?",
+        "When was your last annual physical exam?"
+      ],
+      "disclaimer": "General health information provided is for wellness and educational purposes. Individual health needs vary — consult your healthcare provider for personalized medical advice."
+    }
+  }
+}

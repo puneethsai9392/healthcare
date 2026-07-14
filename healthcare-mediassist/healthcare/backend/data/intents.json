@@ -1,0 +1,174 @@
+{
+  "intents": [
+    {
+      "intent": "symptom_inquiry",
+      "description": "User is asking about symptoms they are experiencing, want to understand what symptoms mean, or are describing how they feel physically.",
+      "examples": [
+        "I have a terrible headache that won't go away",
+        "What does it mean when your chest feels tight?",
+        "I've been feeling dizzy and nauseous for three days",
+        "My throat is sore and I have a runny nose",
+        "I keep getting sharp pains in my lower back",
+        "What are the symptoms of the flu?",
+        "I'm experiencing shortness of breath after climbing stairs",
+        "My joints are swollen and painful in the morning",
+        "I have a rash on my arm that appeared yesterday",
+        "I've been having trouble sleeping and feel fatigued all day"
+      ],
+      "priority": 5
+    },
+    {
+      "intent": "medication_info",
+      "description": "User is asking about medications, dosages, side effects, drug interactions, or how to take their medicine.",
+      "examples": [
+        "What is ibuprofen used for?",
+        "Can I take aspirin and acetaminophen together?",
+        "What are the side effects of metformin?",
+        "How much amoxicillin should I take for an ear infection?",
+        "Is it safe to take lisinopril with food?",
+        "What happens if I miss a dose of my blood pressure medicine?",
+        "Can I drink alcohol while on antibiotics?",
+        "What is the difference between brand name and generic drugs?",
+        "How long should I take prednisone for inflammation?",
+        "Are there any natural alternatives to statins?"
+      ],
+      "priority": 6
+    },
+    {
+      "intent": "appointment_booking",
+      "description": "User wants to schedule, reschedule, cancel, or inquire about medical appointments.",
+      "examples": [
+        "I need to schedule a doctor's appointment",
+        "Can I book a visit with a dermatologist?",
+        "I want to reschedule my appointment for next week",
+        "How do I cancel my upcoming appointment?",
+        "What specialists are available this Friday?",
+        "Do I need a referral to see a cardiologist?",
+        "How soon can I get an appointment with my primary care doctor?",
+        "I need to set up a follow-up visit after my surgery",
+        "What are the available time slots for tomorrow?",
+        "Can I book a telehealth appointment instead?"
+      ],
+      "priority": 3
+    },
+    {
+      "intent": "diagnosis_query",
+      "description": "User is asking about a specific medical diagnosis, wants to understand a condition they've been diagnosed with, or is seeking information about diseases.",
+      "examples": [
+        "What is type 2 diabetes?",
+        "Can you explain what hypertension means?",
+        "I was diagnosed with hypothyroidism, what does that mean?",
+        "What causes Crohn's disease?",
+        "Is asthma a chronic condition?",
+        "How is rheumatoid arthritis different from osteoarthritis?",
+        "What is the prognosis for stage 2 breast cancer?",
+        "My doctor said I have anemia, what should I know?",
+        "What are the risk factors for heart disease?",
+        "Is fibromyalgia a real condition?"
+      ],
+      "priority": 5
+    },
+    {
+      "intent": "treatment_options",
+      "description": "User is asking about treatment plans, procedures, therapies, or ways to manage a medical condition.",
+      "examples": [
+        "What are the treatment options for knee osteoarthritis?",
+        "Is surgery necessary for a herniated disc?",
+        "What therapies are available for depression?",
+        "How is high cholesterol typically treated?",
+        "Can physical therapy help with my shoulder pain?",
+        "What is chemotherapy and how does it work?",
+        "Are there non-surgical options for carpal tunnel syndrome?",
+        "What is the best treatment for acid reflux?",
+        "How effective is immunotherapy for cancer?",
+        "Should I consider alternative medicine for chronic pain?"
+      ],
+      "priority": 5
+    },
+    {
+      "intent": "emergency_assessment",
+      "description": "User is describing symptoms or situations that may require urgent or emergency medical attention.",
+      "examples": [
+        "I'm having severe chest pain and difficulty breathing",
+        "Someone is having a seizure, what should I do?",
+        "I think I'm having a heart attack",
+        "There's blood in my stool and I feel faint",
+        "I accidentally took too many pills",
+        "My child has a very high fever and is unresponsive",
+        "I'm experiencing sudden numbness on one side of my body",
+        "I have a deep wound that won't stop bleeding",
+        "I'm having an allergic reaction and my throat is swelling",
+        "Someone collapsed and isn't breathing"
+      ],
+      "priority": 10
+    },
+    {
+      "intent": "lab_results",
+      "description": "User is asking about laboratory test results, blood work, diagnostic tests, or what specific lab values mean.",
+      "examples": [
+        "What does a high white blood cell count mean?",
+        "My cholesterol is 240, is that bad?",
+        "Can you explain my blood test results?",
+        "What is a normal range for blood sugar levels?",
+        "My hemoglobin A1c is 7.2, what does that indicate?",
+        "What does an elevated liver enzyme mean?",
+        "I need to get a CBC done, what is that?",
+        "My thyroid TSH level is 5.8, is that normal?",
+        "What does a positive ANA test mean?",
+        "How do I read my urinalysis results?"
+      ],
+      "priority": 4
+    },
+    {
+      "intent": "insurance_billing",
+      "description": "User is asking about health insurance coverage, medical billing, costs, claims, or payment options.",
+      "examples": [
+        "Does my insurance cover this procedure?",
+        "How much will an MRI cost without insurance?",
+        "I received a bill I don't understand, can you help?",
+        "What is a copay versus a deductible?",
+        "How do I file an insurance claim?",
+        "Is this medication covered under my plan?",
+        "What are my out-of-pocket costs for surgery?",
+        "Can I set up a payment plan for my medical bills?",
+        "How do I appeal a denied insurance claim?",
+        "What does out-of-network mean?"
+      ],
+      "priority": 2
+    },
+    {
+      "intent": "mental_health",
+      "description": "User is asking about mental health topics including anxiety, depression, stress, therapy, or emotional wellbeing.",
+      "examples": [
+        "I've been feeling really anxious lately",
+        "What are the signs of depression?",
+        "How can I manage my stress levels?",
+        "Should I see a therapist or a psychiatrist?",
+        "I'm having trouble with panic attacks",
+        "What is cognitive behavioral therapy?",
+        "I feel overwhelmed and don't know how to cope",
+        "Are there medications for social anxiety?",
+        "How do I know if I have PTSD?",
+        "I'm struggling with grief after losing a loved one"
+      ],
+      "priority": 7
+    },
+    {
+      "intent": "general_health",
+      "description": "User is asking about general health topics, wellness, nutrition, exercise, preventive care, or lifestyle advice.",
+      "examples": [
+        "How much water should I drink per day?",
+        "What foods are good for heart health?",
+        "How often should I exercise?",
+        "What vaccinations do adults need?",
+        "How can I improve my immune system?",
+        "What are the benefits of getting enough sleep?",
+        "Should I take a daily multivitamin?",
+        "How often should I get a physical exam?",
+        "What is a healthy BMI range?",
+        "How can I lower my blood pressure naturally?"
+      ],
+      "priority": 2
+    }
+  ]
+}
